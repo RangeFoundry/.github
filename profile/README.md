@@ -1,9 +1,9 @@
-<p align="center">
+<h1 align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RangeFoundry/brand/main/rangefoundry/rangefoundry-dark.svg">
     <img src="https://raw.githubusercontent.com/RangeFoundry/brand/main/rangefoundry/rangefoundry-light.svg" alt="RangeFoundry" width="360">
   </picture>
-</p>
+</h1>
 
 [![Sponsor](https://img.shields.io/badge/Sponsor-eikelandin-db61a2?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/eikelandin)
 [![Discord](https://img.shields.io/badge/Discord-join-5865F2?logo=discord&logoColor=white)](https://discord.gg/hUCSjDYNaa)
