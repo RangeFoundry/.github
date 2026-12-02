@@ -10,11 +10,11 @@
 
 Open-source software and hardware for sport shooters, hunters and reloaders. Use it, build it, change it.
 
-The projects live in the [OpenReloading](https://github.com/OpenReloading) organization:
+The projects:
 
-- [Workbench](https://github.com/OpenReloading/Ballistics): a ballistics database with interior and exterior ballistics simulations. Open the [app](https://openreloading.github.io/Ballistics/) or its [docs](https://openreloading.github.io/Ballistics/docs/).
-- [Feeder](https://github.com/OpenReloading/Feeder): a parametric brass and bullet collator for reloading, with a [build guide](https://openreloading.github.io/Feeder/).
-- [AutoLever](https://github.com/OpenReloading/AutoLever): a pneumatic drive for the Lee APP reloading press, with a [build guide](https://openreloading.github.io/AutoLever/).
+- [Workbench](https://github.com/RangeFoundry/workbench): a ballistics database with interior and exterior ballistics simulations. Open the [app](https://rangefoundry.github.io/workbench/) or its [docs](https://rangefoundry.github.io/workbench/docs/).
+- [Feeder](https://github.com/RangeFoundry/feeder): a parametric brass and bullet collator for reloading, with a [build guide](https://rangefoundry.github.io/feeder/).
+- [AutoLever](https://github.com/RangeFoundry/autolever): a pneumatic drive for the Lee APP reloading press, with a [build guide](https://rangefoundry.github.io/autolever/).
 - [BuildGuide](https://github.com/OpenReloading/BuildGuide): interactive build guides for hardware from one JSON file. See the [docs and examples](https://openreloading.github.io/BuildGuide/).
 
 Logos, colors and type: [RangeFoundry/brand](https://github.com/RangeFoundry/brand).
