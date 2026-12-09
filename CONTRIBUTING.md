@@ -5,7 +5,7 @@ How to report a problem and propose a change in a RangeFoundry repository that h
 ## Report a problem or ask for something
 
 - Open an issue with the bug report, feature request or question form, and start with the plain-words field: what is wrong or wanted, for someone who does not know the code.
-- Report a vulnerability privately, as the [security policy](https://github.com/RangeFoundry/.github/blob/main/SECURITY.md) describes, never as an issue.
+- Report a vulnerability privately, as the repository's `SECURITY.md` describes, never as an issue. Without one, follow the [organization security policy](https://github.com/RangeFoundry/.github/blob/main/SECURITY.md).
 
 ## Propose a change
 
