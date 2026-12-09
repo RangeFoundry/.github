@@ -4,7 +4,7 @@ This policy applies to every RangeFoundry repository without a `SECURITY.md` of 
 
 ## Supported versions
 
-Only the latest release of a project receives fixes while it is in early alpha (0.0.x).
+Only the latest release of each project receives fixes.
 
 ## Reporting a vulnerability
 
