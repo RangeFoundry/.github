@@ -4,7 +4,7 @@ This policy applies to every RangeFoundry repository without a `SECURITY.md` of 
 
 ## Supported versions
 
-Only the latest release of a project receives fixes while it is in early alpha (0.0.x).
+Only the latest release of each project receives fixes.
 
 ## Reporting a vulnerability
 
@@ -15,4 +15,4 @@ Report it privately, never as a public issue, a discussion or on Discord:
 
 The maintainers answer in the advisory and publish it with the fix.
 
-The maintainers give a first answer within 14 days of the report. A confirmed vulnerability is fixed in a release within 90 days of the report, and the disclosure date is agreed with the reporter.
+The maintainers agree the disclosure date with the reporter.

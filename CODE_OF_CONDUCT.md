@@ -1,0 +1,5 @@
+# Code of conduct
+
+Every RangeFoundry project follows the [Contributor Covenant, version 2.1](https://www.contributor-covenant.org/version/2/1/code_of_conduct/), in every project space: the repositories, their issues, pull requests and discussions, and the [RangeFoundry Discord](https://discord.gg/hUCSjDYNaa).
+
+Report unacceptable behavior to the maintainers privately: on the repository's Security tab, choose "Report a vulnerability" (GitHub private vulnerability reporting). The maintainers handle a conduct report in confidence and never publish it.
