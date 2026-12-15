@@ -24,4 +24,4 @@ Read the [contributing guide](https://github.com/RangeFoundry/.github/blob/main/
 
 ## Maintainer
 
-[eikelandin](https://github.com/eikelandin) of [PiMetry](https://pimetry.de/) maintains RangeFoundry, and also [CedarLoom](https://github.com/CedarLoom), [LandinHaus](https://github.com/LandinHaus) and [Filamend](https://github.com/filamend).
+[Eike Landin](https://github.com/eikelandin) maintains RangeFoundry, and also [CedarLoom](https://github.com/CedarLoom), [LandinHaus](https://github.com/LandinHaus) and [Filamend](https://github.com/filamend).
