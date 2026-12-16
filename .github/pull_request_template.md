@@ -1,8 +1,8 @@
 <!-- Title: Conventional Commits, for example `fix(scope): summary`. It becomes the squash commit. -->
 
-## ELI5
+## Summary
 
-<!-- Two or three sentences a non-developer understands: what was wrong or missing, and what is different now. -->
+<!-- One or two plain sentences: what changed and why. -->
 
 ## What changed
 
@@ -22,6 +22,12 @@
 
 Closes #
 
+## Done when
+
+<!-- One row per Done when item of the linked issue, in its order: the item, met or not met, and the evidence. A row reads like:
+- Exports keep the column order: met, `npm test -- export` passes.
+Write None when the issue has no Done when items. -->
+
 ## Proof
 
 <!-- A screenshot or a preview link, or N/A with the evidence that it works. -->
@@ -30,7 +36,6 @@ Closes #
 
 <!-- Tick what holds; below the list, the commands run with their results, or why no test was added. -->
 
-- [ ] Tested by hand
 - [ ] Tests added, or the reason none were added is below
 - [ ] Each added test fails without this change
 
