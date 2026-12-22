@@ -10,14 +10,6 @@
 
 RangeFoundry makes open-source software and hardware for sport shooters, hunters and reloaders. Use it, build it, change it.
 
-## Projects
-
-- [Workbench](https://rangefoundry.github.io/workbench/) simulates interior and exterior ballistics in your browser, from cartridge, bullet and powder records that name their source ([source](https://github.com/RangeFoundry/workbench)).
-- [Feeder](https://rangefoundry.github.io/feeder/) is a parametric, 3D-printed collator that feeds loose brass base down for reloading ([source](https://github.com/RangeFoundry/feeder)).
-- [AutoLever](https://rangefoundry.github.io/autolever/) is a pneumatic drive that works the lever of a Lee APP reloading press ([source](https://github.com/RangeFoundry/autolever)).
-
-Each project's README or site covers how to use or build it, and its safety notes.
-
 ## Contribute
 
 Read the [contributing guide](https://github.com/RangeFoundry/.github/blob/main/CONTRIBUTING.md) before you open a pull request, and the [support page](https://github.com/RangeFoundry/.github/blob/main/SUPPORT.md) when you need help. Report a vulnerability as the [security policy](https://github.com/RangeFoundry/.github/blob/main/SECURITY.md) describes. Every project follows the [code of conduct](https://github.com/RangeFoundry/.github/blob/main/CODE_OF_CONDUCT.md).
